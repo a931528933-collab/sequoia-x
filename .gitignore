@@ -36,3 +36,13 @@ build/
 
 # Hypothesis 测试缓存
 .hypothesis/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+*.ipa
+*.xcarchive
+*.dSYM
+*.dSYM.zip
